@@ -1,0 +1,6 @@
+{
+  "name": "Mother's Public School Alumni Network",
+  "description": "Independent alumni networking portal for former students of Mother's Public School, Badaun Road, Maheshpura Crossing, Bareilly, Uttar Pradesh, India. One School. Every Generation. Connected Forever.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
